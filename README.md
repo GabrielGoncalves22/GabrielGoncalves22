@@ -31,8 +31,8 @@ BSc in Informatics Engineering from **ISEP**, with a particular interest in **ba
 [<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg' alt='Linux' title='Linux' height='40'>](https://ubuntu.com/)
  
 ### 🔍 Where to find me
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabrielg0ncalves)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-g0ncalves)
 [![Email](https://img.shields.io/badge/Email-1F3A5F?style=for-the-badge)](mailto:gabriel.almeida2001@hotmail.com)
  
 </div>
